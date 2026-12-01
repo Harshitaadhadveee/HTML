@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Montserrat", sans-serif;
+
+}
+.body{
+    height:100vh;
+    width:100%;
+    box-sizing:border-box;
+}
+
+.d-flex{
+    display: flex;
+}
+
+.container{
+    width: 100%;
+}
+
+.justify-content-center {
+    justify-content:center;
+}
+
+.justify-content-start {
+    justify-content:start;
+}
+.justify-content-end {
+    justify-content:end;
+}
+.justify-content-around {
+    justify-content:space-around;
+}
+
+.justify-content-between {
+    justify-content:space-between;
+}
+.justify-content-evenly {
+    justify-content:space-evenly;
+}
+.align-items-center{
+    align-items: center;
+}
+
+.back-image{
+    background-image:url("lotas.png");
+    background-repeat: no-repeat;
+    background-size:cover;
+    width: 100%;
+    background-attachment: fixed;
+    background-position: center;
+    height: 2000px;
+}
+.file{
+    padding: 3px;
+    border-radius: 3px;
+    font-weight: 500;
+}
+.inner-box{
+    height: 750px;
+    width: 700px;
+    background-color:rgb(250, 248, 248) ;
+    border-radius: 8px;
+    margin-top: 200px;
+}
+
+.heading{
+    color: green;
+    margin-top: 20px;
+}
+.first-left-box{
+    padding: 15px;
+    border: 1px solid green;
+    color: gray;
+    margin-left: 50px;
+    border-radius: 5px;
+    margin-top: 30px;
+    width: 250px;
+    font-weight: 600;
+}
+.first-right-box{
+   padding: 15px;
+   border: 1px solid green; 
+   color: gray;
+   margin-right: 50px;
+   border-radius: 5px;
+   margin-top: 30px;
+   width: 250px;
+   font-weight: 600;
+}
+.option{
+    border: none;
+    font-family: font-family: "Montserrat", sans-serif;;
+}
+
+.Message{
+    padding: 15px;
+   border: 1px solid green; 
+   color: gray;
+   margin-left: 50px;
+   border-radius: 5px;
+   margin-top: 30px;
+   width: 81%;
+   font-weight: 600;
+   height: 200px;
+}
+
+.text{
+    margin-left: 50px;
+    margin-top: 35px;
+    font-weight: 600;
+    font-size: larger;
+    color: rgb(65, 65, 65);
+}
+
+.last-button{
+    color: white;
+    background: linear-gradient(90deg, #2b2b2b 0%, #1f3a2b 45%, #145a32 100%);
+    width: 81%;
+    margin-top: 30px;
+    margin-left: 50px;
+    height: 70px;
+    font-size: larger;
+    border-radius: 8px;
+    font-weight: 500;
+}

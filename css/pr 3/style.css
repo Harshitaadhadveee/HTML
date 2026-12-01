@@ -1,0 +1,29 @@
+.product-box{
+    width: 350px;
+    border: 2px solid cadetblue;
+    padding: 20px 20px;
+    berder-rades;200px;
+    font-family: "Arial Rounded MT Bold", Arial, sans-serif;
+}
+.product-image{
+    width: 350px;
+}
+.product-subtitle{
+    font-weight: 600;
+    font-size: 20px;
+}
+.product-offer{
+    font-weight: 680;
+}
+.product-shop-now-btn{
+    width: 100%;
+    height: 50px;
+    font-size: 20px;
+    background-color: #548483;
+    border: none;
+    border-radius: 5px;
+    
+}
+.product-price{
+    color: #375150;
+}

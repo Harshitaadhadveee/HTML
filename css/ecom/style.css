@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Roboto", sans-serif;
+
+}
+.body{
+    height:100vh;
+    width:100%;
+    box-sizing:border-box;
+}
+
+.d-flex{
+    display: flex;
+}
+
+.container{
+    width: 1400px;
+}
+
+.justify-content-center {
+    justify-content:center;
+}
+
+.justify-content-start {
+    justify-content:start;
+}
+.justify-content-end {
+    justify-content:end;
+}
+.justify-content-around {
+    justify-content:space-around;
+}
+
+.justify-content-between {
+    justify-content:space-between;
+}
+.justify-content-evenly {
+    justify-content:space-evenly;
+}
+.align-items-center{
+    align-items: center;
+}
+
+.top-header-first{
+    padding: 10px 0px;
+    background-color: rgb(171, 168, 168);
+}
+.top-header-second{
+    padding: 20px 0px;
+}
+
+.ri-shopping-cart-fill{
+    color: green;
+    font-size: 25px;
+    margin-right: 10px;
+}
+
+.header-logo h2{
+    color: rgb(38, 37, 37);
+    font-size: 28px;
+
+}
+
+.header-logo{
+    margin-right: 20px;
+}
+
+.header-location-box{
+    width: 150px;
+    border-radius: 5px;
+    border: 0.5px solid rgb(49, 49, 49);
+    margin-left: 15px;
+    color: rgb(66, 66, 66);
+
+}
+
+.header-input-box{
+    border: 0.5px solid rgb(62, 62, 62);
+    width: 450px;
+    border-radius: 5px;
+    color: rgb(54, 54, 54);
+    
+}
+.header-input-box input {
+    border: none ;
+    text-decoration: none;
+    
+}
+.src{
+    margin-left: 10px;
+}
+
+.top-header-second-right{
+    color: rgb(169, 169, 169);
+    font-size: 25px;
+}
+
+.button-all{
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 15px;
+    
+}
+.word{
+    color: black;
+    text-decoration: none;
+    margin-left: 30px;
+}
+.ri-search-line{
+    margin-right: 10px;
+}
+.hr1{
+    margin-top: 10px;
+}
